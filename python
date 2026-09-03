@@ -1,0 +1,13 @@
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+operator = input("enter the operator you wanna use: +,-,*,/: ")
+if operator == '+':
+    print("Sum of numbers is: ", num1 + num2)
+elif operator == '-':
+    print("Difference between number is: ", num1 - num2)
+elif operator == '*':
+    print("Multiplication of numbers is: ",num1 * num2)
+elif operator == '/':
+    print("Division of two numbers is: ", num1 / num2)
+else:
+    print("Type correct operator.")
