@@ -1,0 +1,28 @@
+#include <iostream>
+
+using namespace std;// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+int main() {
+    float num1, num2;
+    cout << "Enter first numbers: ";
+    cin >> num1;
+    cout << "Enter second numbers: ";
+    cin >> num2;
+    char result;
+    cout<< "Choose which operator to use( +,-,*,/): ";
+    cin >> result;
+    switch (result) {
+        case '+':
+            cout << num1 + num2 << endl;
+            return 0;
+            case '-':
+            cout << num1 - num2 << endl;
+            return 0;
+            case '*':
+            cout << num1 * num2 << endl;
+            return 0;
+            case '/':
+            cout << num1 / num2 << endl;
+            return 0;
+    }
+    return 0;
+}
