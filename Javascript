@@ -1,0 +1,30 @@
+const readline = require("readline");
+
+const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+rl.question("Enter first number: ", (num1) => {
+    let number = Number(num1);
+    console.log("Your fisrt number is: ", num1);
+    rl.question("Enter second number: ", (num2) => {
+        let number = Number(num2);
+        console.log("Your second number is: ", num2);
+        rl.question("Which arithmetic tool you want to use(+,-,*,/): ", (tool) => {
+            if (tool == '+') {
+                a = num1 + num2
+                console.log("Your sum is " + a)
+            } else if (tool == '-') {
+                b = num1 - num2
+                console.log("Your difference is " + b)
+            } else if (tool == '*') {
+                c = num1 * num2
+                console.log("Your multiplication is " + c)
+            } else if (tool == '/') {
+                d = num1 / num2
+                console.log("Your division is " + d)
+            }
+        });
+    });
+});
